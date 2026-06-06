@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rupa Sri | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+/* Navbar */
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:#020617;
+    padding:15px 0;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* Sections */
+section{
+    min-height:100vh;
+    padding:80px 20px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+/* Home */
+#home{
+    background:linear-gradient(135deg,#1e3a8a,#0ea5e9);
+}
+
+#home h1{
+    font-size:40px;
+}
+
+/* Resume Button */
+.resume-btn{
+    margin-top:20px;
+    padding:10px 20px;
+    background:#22c55e;
+    border:none;
+    border-radius:5px;
+    color:white;
+    cursor:pointer;
+    text-decoration:none;
+}
+
+/* About */
+#about{
+    background:#111827;
+}
+
+/* Skills */
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    justify-content:center;
+    margin-top:20px;
+}
+
+.skill{
+    background:#38bdf8;
+    padding:10px 15px;
+    border-radius:20px;
+    color:black;
+}
+
+/* Projects */
+#projects{
+    background:#0f172a;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    max-width:1000px;
+    width:100%;
+}
+
+.project{
+    background:#1f2937;
+    padding:20px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.project:hover{
+    transform:translateY(-10px);
+}
+
+/* Contact */
+#contact{
+    background:#111827;
+}
+
+input, textarea{
+    width:100%;
+    max-width:400px;
+    padding:10px;
+    margin:10px 0;
+    border:none;
+    border-radius:5px;
+}
+
+button{
+    padding:10px 20px;
+    background:#38bdf8;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* Animation */
+.fade{
+    opacity:0;
+    transform:translateY(30px);
+    transition:1s;
+}
+
+.fade.show{
+    opacity:1;
+    transform:translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- Home -->
+<section id="home">
+    <h1>Hi, I'm Rupa Sri 👋</h1>
+    <p>Data Analyst | B.Tech Student | Web Developer</p>
+
+    <!-- Resume Button -->
+    <a href="C:\Users\Srikanth\OneDrive\Desktop\Srikanth_\Education\resume.pdf"download class="resume-btn">Download Resume</a>
+</section>
+
+<section id="about" class="fade">
+    <h2>About Me</h2>
+    <p>
+        I am Rupa Sri, a passionate B.Tech student with strong interest in Data Science,
+        Data Analysis, and Web Development. I enjoy solving problems and building
+        efficient applications.
+    </p>
+
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Java</div>
+        <div class="skill">Python</div>
+        <div class="skill">C</div>
+        <div class="skill">C++</div>
+        <div class="skill">Data Structures</div>
+        <div class="skill">Advanced Data Structures</div>
+        <div class="skill">Data Science</div>
+        <div class="skill">SQL</div>
+    </div>
+</section>
+
+<<section id="projects" class="fade">
+    <h2>Projects</h2>
+
+    <div class="projects">
+        <div class="project">
+            <h3>Image Gallery</h3>
+            <p>Responsive gallery with filters and lightbox.</p>
+        </div>
+
+        <div class="project">
+            <h3>Calculator</h3>
+            <p>Basic calculator with keyboard support.</p>
+        </div>
+
+        <div class="project">
+            <h3>Data Analysis</h3>
+            <p>Analyzed datasets using Python and Excel.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="fade">
+    <h2>Contact Me</h2>
+
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea rows="4" placeholder="Your Message"></textarea>
+    <button onclick="alert('Message Sent!')">Send</button>
+
+    <p style="margin-top:15px;">📧 Email: your-karirupasri19@gmail.com</p>
+</section>
+
+<script>
+// Scroll Animation
+const faders = document.querySelectorAll(".fade");
+
+window.addEventListener("scroll", () => {
+    faders.forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if(rect.top < window.innerHeight - 100){
+            el.classList.add("show");
+        }
+    });
+});
+</script>
+
+</body>
+</html>
